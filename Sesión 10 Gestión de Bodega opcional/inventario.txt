@@ -1,0 +1,6 @@
+12345|Coca Cola|16|Bodega
+23456|Pepsi Cola|15|Almacen
+34567|Cachantún|36|Bodega
+45678|Bilz|24|Almacen
+56789|Pap|24|Bodega
+67890|Kem Piña|12|Almacen
